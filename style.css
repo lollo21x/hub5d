@@ -53,16 +53,16 @@ h1 {
     background-color: #fe8623;
     color: white;
     text-decoration: none;
-    border-radius: 32px;
+    border-radius: 24px;
     font-size: 1.1rem;
     font-weight: 600;
-    transition: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
     text-align: center;
 }
 
 .button:hover {
-    transform: none;
-    box-shadow: none;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .button:focus-visible {
@@ -70,15 +70,29 @@ h1 {
     outline-offset: 4px;
 }
 
+/* Icone duotone: contorno pieno + riempimento tenue
+   .f = forma con riempimento tenue
+   .o = punto/forma piena senza contorno */
 .button-icon {
-    width: 34px;
-    height: 34px;
+    width: 38px;
+    height: 38px;
     flex: 0 0 auto;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
+    overflow: visible;
+}
+
+.button-icon .f {
+    fill: currentColor;
+    fill-opacity: 0.28;
+}
+
+.button-icon .o {
+    fill: currentColor;
+    stroke: none;
 }
 
 .button.clock {
@@ -123,12 +137,12 @@ h1 {
         min-height: 112px;
         padding: 1rem 0.4rem;
         gap: 0.65rem;
-        border-radius: 27px;
+        border-radius: 20px;
         font-size: 0.9rem;
     }
 
     .button-icon {
-        width: 29px;
-        height: 29px;
+        width: 32px;
+        height: 32px;
     }
 }
